@@ -2,8 +2,9 @@
   "private": true,
   "scripts": {
     "build": "next build",
-    "dev": "next dev --turbopack",
-    "start": "next start"
+    "dev": "npm run clean && next dev --turbopack ",
+    "start": "next start",
+    "clean": "rm -rf .next"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
